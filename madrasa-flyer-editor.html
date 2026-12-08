@@ -791,7 +791,9 @@
   .editable-hint:hover::after { display: flex; }
   .editable-hint:hover { outline: 2px dashed rgba(200,153,58,0.6); outline-offset: 2px; }
 </style>
-<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/></head>
+<link href="manifest.json" rel="manifest"/><link href="favicon.ico" rel="icon" type="image/x-icon"/><link rel="apple-touch-icon" href="./apple-touch-icon.png">
+<meta name="theme-color" content="#007bff">
+</head>
 <body>
 <!-- Loading overlay -->
 <div id="loadingOverlay">
@@ -1552,5 +1554,6 @@ document.getElementById('editorOverlay').addEventListener('click', function(e) {
 initDB();
 loadDefaultFlyer();
 </script>
+<script src="./pwa-register.js" defer></script>
 </body>
 </html>
